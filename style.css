@@ -1,16 +1,18 @@
 :root {
-  --bg: #ecf9ff;
-  --surface: #a0d4e9;
-  --surface-2: #4658ca;
+  /*bg = den helt store background*/
+  --bg: #caeeff;
+  /*surface = den ved erfaring og beskrivelse af projects*/
+  --surface: #cff1ff;
+  /* all down is text*/
   --text: #c7417f;
-  --muted: #21566e;
-  --accent: #ff6fa4; /* change this one color to restyle the whole site */
+  --muted: #c7417f;
+  --accent: #c7417f; /* change this one color to restyle the whole site */
   --radius: 14px;
   --max: 1100px;
 }
 
 h1, h2, h3, .brand {
-  font-family: "Kranky", system-ui, sans-serif;
+  font-family: "Gorditas", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -51,7 +53,7 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
   text-decoration: none; font-weight: 500; transition: transform .15s, border-color .15s;
 }
 .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
-.btn-primary { background: var(--accent); color: #1a1205; border-color: var(--accent); }
+.btn-primary { background: var(--accent); color: #caeeff; border-color: var(--accent); }
 
 .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .chips li {
@@ -60,7 +62,7 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
 }
 .btn {
   background: var(--accent);
-  color: #1a1205;
+  color: #ffffff;
   border-color: var(--accent);
 }
 
@@ -70,14 +72,20 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
 /* Tabs */
 .tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.75rem; }
 .tab {
-  font: inherit; color: var(--muted); background: transparent; cursor: pointer;
+  font: inherit; color: var(--muted); background: #caeeff; cursor: pointer;
   padding: .5rem 1.1rem; border-radius: 999px; border: 1px solid var(--surface-2);
 }
 .tab:hover { color: var(--text); }
-.tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #1a1205; font-weight: 600; }
+.tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #ffffff; font-weight: 600; }
 
 /* Project cards */
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+@media (max-width: 800px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .grid { grid-template-columns: 1fr; } }
 .card {
   font: inherit; color: inherit; text-align: left; cursor: pointer; padding: 0;
   background: var(--surface); border: 1px solid var(--surface-2); border-radius: var(--radius);
@@ -100,7 +108,7 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
 .card-meta { display: flex; flex-wrap: wrap; gap: .6rem; font-size: .8rem; color: var(--muted); align-items: center; }
-.status { color: #7bd88f; }
+.status { color: #1200b1; }
 .status.wip { color: var(--accent); }
 .empty { color: var(--muted); }
 
@@ -118,9 +126,10 @@ dialog .chips, dialog .button-row { margin-top: 1rem; }
   font-size: 1.5rem; line-height: 1; color: var(--text); background: var(--surface-2);
   border: 0; border-radius: 50%; cursor: pointer;
 }
-.gallery { display: grid; gap: .75rem; margin: 1rem 0; }
+.gallery { display: grid; color: #ffffff;gap: .75rem; margin: 1rem 0; grid-template-columns: repeat(var(--cols, 1), 1fr); }
+.gallery { background: #ffffff; padding: .75rem; border-radius: 14px; }
 .gallery img { width: 100%; border-radius: 10px; display: block; }
-.video { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; margin: 1rem 0; }
+@media (max-width: 600px) { .gallery { grid-template-columns: 1fr; } }
 
 .footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--surface-2); margin-top: 2rem; }
 
@@ -139,3 +148,5 @@ dialog .chips, dialog .button-row { margin-top: 1rem; }
   max-width: none;               /* stops the hero from being narrow */
   box-shadow: 0 4px 20px rgba(194, 210, 255, 0.08);  /* soft shadow, optional */
 }
+
+

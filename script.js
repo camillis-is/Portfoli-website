@@ -68,7 +68,7 @@ function cover(project) {
 function card(project) {
   return h(
     "button",
-    { class: "card", type: "button", onclick: () => openProject(project) },
+    { class: "card" + (project.wide ? " wide" : ""), type: "button", onclick: () => openProject(project) },
     h("div", { class: "thumb" }, cover(project)),
     h(
       "div",
@@ -140,7 +140,7 @@ function openProject(p) {
         loading: "lazy",
       }),
     p.images && p.images.length
-      ? h("div", { class: "gallery" }, p.images.map((src) => h("img", { src, alt: p.title, loading: "lazy" })))
+      ? h("div", { class: "gallery", style: `--cols:${p.columns || 1}` }, p.images.map((src) => h("img", { src, alt: p.title, loading: "lazy" })))
       : !p.youtube && h("div", { class: "thumb big" }, placeholder(p)),
     p.description && h("p", {}, p.description),
     p.tags && p.tags.length && h("ul", { class: "chips" }, p.tags.map((t) => h("li", {}, t))),
