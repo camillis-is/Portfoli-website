@@ -1,10 +1,10 @@
 :root {
-  --bg: #D7EEFC;
-  --surface: #5d7dcf;
-  --surface-2: #353156;
-  --text: #353156;
-  --muted: #0a225a;
-  --accent: #47d4ff; /* change this one color to restyle the whole site */
+  --bg: #D0f1ff;
+  --surface: #97daf5;
+  --surface-2: #3647b4;
+  --text: #f97bab;
+  --muted: #60b0fb;
+  --accent: #ffccdf; /* change this one color to restyle the whole site */
   --radius: 14px;
   --max: 1100px;
 }
