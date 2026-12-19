@@ -8,17 +8,15 @@ const SITE = {
   name: "Camilla Jessen",
   title: "Datamatiker student · Game developer & illustrator",
   intro:
-    "I'm a 2nd semester Computer Science (Datamatiker) student who makes video games, illustrations and art. Here is some of what I've made and what I'm working on.",
+    "I'm a 2nd semester at Datamatiker student, who makes video games, illustrations and art. Here is some of what I've made and what I'm working on.",
 
   about: [
-    "Write a few sentences about yourself here. Who are you, what do you love making, and what are you looking for (internship, collaboration, jobs)?",
-    "Add a second paragraph if you want, or delete this line.",
+    "Hewo",
   ],
 
   skills: [
-    "Game development",
-    "Illustration",
-    "Digital painting",
+    "Self Learnd Game coding",
+    "Self Learnd Illustration/Digital painting",
     // add or remove skills here
   ],
 
@@ -26,9 +24,9 @@ const SITE = {
 
   // Buttons in the top section and contact section. Remove any you don't use.
   links: [
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/your-profile" },
-    { label: "GitHub", url: "https://github.com/your-username" },
-    { label: "itch.io", url: "https://your-username.itch.io" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/camilla-jessen-11508821a/" },
+    { label: "GitHub", url: "https://github.com/camillis-is" },
+    { label: "Charred Toast Studi", url: "https://www.instagram.com/charred_toast_studio/"}
     // { label: "ArtStation", url: "https://www.artstation.com/your-username" },
   ],
 };
@@ -36,7 +34,7 @@ const SITE = {
 // The project tabs. "All" is added automatically.
 // A project's "category" must match one of these names exactly.
 // Add, rename, remove or reorder them however you like.
-const TABS = ["Games", "Art & Illustration", "Video", "School projects"];
+const TABS = ["School projects", "Art & Illustration", "Games", "CTS"];
 
 // =====================================================
 //  PROJECTS
@@ -58,9 +56,9 @@ const TABS = ["Games", "Art & Illustration", "Video", "School projects"];
 
 const PROJECTS = [
   {
-    title: "My Game Title",
+    title: "Sketch Fight",
     category: "Games",
-    status: "In progress",
+    status: "Made at a Game jam/In progress",
     year: "2026",
     description:
       "Describe your game: what is it about, what did you do (code, art, design), and what engine did you use?",
