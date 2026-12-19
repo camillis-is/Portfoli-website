@@ -121,3 +121,12 @@ dialog .chips, dialog .button-row { margin-top: 1rem; }
   .about-grid { grid-template-columns: 1fr; }
   .hero { padding-top: 3rem; }
 }
+
+.box {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 2.5rem;
+  margin-block: 1.5rem;
+  max-width: none;               /* stops the hero from being narrow */
+  box-shadow: 0 4px 20px rgba(194, 210, 255, 0.08);  /* soft shadow, optional */
+}
