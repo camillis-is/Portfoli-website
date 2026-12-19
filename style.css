@@ -9,6 +9,10 @@
   --max: 1100px;
 }
 
+h1, h2, h3, .brand {
+  font-family: "Kranky", system-ui, sans-serif;
+}
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
