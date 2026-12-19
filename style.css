@@ -1,9 +1,9 @@
 :root {
-  --bg: #acdeff;
+  --bg: #D7EEFC;
   --surface: #5d7dcf;
-  --surface-2: #0f1f42;
-  --text: #141b7e;
-  --muted: #a1afd1;
+  --surface-2: #353156;
+  --text: #353156;
+  --muted: #0a225a;
   --accent: #47d4ff; /* change this one color to restyle the whole site */
   --radius: 14px;
   --max: 1100px;
