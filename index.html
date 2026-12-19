@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio of games, art and illustration." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#top" class="brand" id="brand"></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow" id="hero-title"></p>
+      <h1 id="hero-name"></h1>
+      <p class="lead" id="hero-intro"></p>
+      <div class="button-row" id="hero-links"></div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div id="about-text"></div>
+        <ul class="chips" id="skills"></ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="tabs" role="tablist" aria-label="Project categories" id="tabs"></div>
+      <div class="grid" id="grid" role="tabpanel"></div>
+      <p class="empty" id="empty" hidden>Nothing here yet.</p>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Want to work together or just say hi?</p>
+      <div class="button-row" id="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span id="footer-text"></span></footer>
+
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <button class="close" id="dialog-close" aria-label="Close">×</button>
+    <div id="dialog-body"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
